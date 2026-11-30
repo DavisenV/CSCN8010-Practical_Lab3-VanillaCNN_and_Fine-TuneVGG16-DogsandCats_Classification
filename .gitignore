@@ -12,5 +12,5 @@ wheels/
 .env.local
 .config
 
-# Data folder
+# Excluding large folders
 data/
