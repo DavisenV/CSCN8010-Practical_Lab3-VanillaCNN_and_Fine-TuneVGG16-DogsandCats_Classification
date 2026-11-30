@@ -67,9 +67,9 @@ The images are **not included in this repository** because the `data/` folder is
 │   ├── kaggle_dogs_vs_cats/
 │   │   └── train/                 # full Kaggle training set (25,000 images)
 │   └── kaggle_dogs_vs_cats_small/ # 5,000 image subset
-│       ├── train/      (cat/, dog/)
-│       ├── validation/ (cat/, dog/)
-│       └── test/       (cat/, dog/)
+│       ├── test/         (cat/, dog/)
+│       ├── train/        (cat/, dog/)
+│       └── validation/   (cat/, dog/)
 ├── docs/                          # project documentation and submission files
 │   ├── CSCN8010-Practical Lab2–Vanilla CNN and Fine-Tune VGG16 - for Dogs and Cats Classification.docx
 │   ├── CSCN8010-Practical Lab2–Vanilla CNN and Fine-Tune VGG16 - for Dogs and Cats Classification.pdf
